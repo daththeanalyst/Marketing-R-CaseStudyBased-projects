@@ -94,8 +94,8 @@ Tools: R (fixest, modelsummary), Econometrics (IV, 2SLS), A/B Test Design.
 
 ### 📬 Contact
 
--   **Author:** [Your Name]
+-   **Author:** [Dimitrios Athinaios]
 
--   **LinkedIn:** [Link]
+-   **LinkedIn:** [https://www.linkedin.com/in/dimitriosath/]
 
--   **Email:** [Email]
+-   **Email:** [dath.analyst@gmail.com]
