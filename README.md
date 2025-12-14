@@ -1,7 +1,3 @@
-Here is the clean version of your `README.md` without the citations, ready to copy and paste directly into GitHub.
-
-* * * * *
-
 Marketing & Data Analytics Portfolio
 ====================================
 
